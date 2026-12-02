@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-label="DOKII Logo">
+  <!-- Deep Espresso D-Container -->
+  <path d="M18 10 H62 C93 10 112 31 112 60 C112 89 93 110 62 110 H18 C11 110 8 106 8 99 V21 C8 14 11 10 18 10 Z" fill="#3E2723"/>
+  <!-- 'd' in Playful Cyan -->
+  <path d="M44 19 V57 H35 V53 C32 56 28 57 24 57 C16 57 11 50 11 41 C11 32 16 25 24 25 C28 25 32 27 34 30 V19 H44 Z M28 34 C24 34 21 37 21 41 C21 45 24 48 28 48 C32 48 34 45 34 41 C34 37 32 34 28 34 Z" fill="#59E2FF"/>
+  <!-- 'o' in Crimson Red with 4-point Deep Espresso Sparkle -->
+  <circle cx="77" cy="40" r="19" fill="#FF4043"/>
+  <path d="M77 27 L80.5 36.5 L90 40 L80.5 43.5 L77 53 L73.5 43.5 L64 40 L73.5 36.5 Z" fill="#3E2723"/>
+  <!-- 'k' in Electric Cobalt -->
+  <path d="M16 63 H28 V77 L38 67 L48 74 L37 83 L49 97 L38 102 L28 89 V101 H16 Z" fill="#4476FF"/>
+  <!-- 'ii' in Sunny Yellow & Warm Tangerine with Deep Espresso Smile Connection -->
+  <rect x="55" y="62" width="17" height="9" rx="4.5" fill="#FFDB70"/>
+  <rect x="57" y="73" width="14" height="27" rx="3" fill="#FFDB70"/>
+  <rect x="76" y="62" width="17" height="9" rx="4.5" fill="#FF9D4D"/>
+  <rect x="77" y="73" width="14" height="27" rx="3" fill="#FF9D4D"/>
+  <path d="M52 75 C57 93 91 93 96 75" fill="none" stroke="#3E2723" stroke-width="6.5" stroke-linecap="round"/>
+</svg>

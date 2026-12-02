@@ -1,0 +1,6 @@
+{
+  "name": "DOKII — Coming Soon",
+  "description": "DOKII — Heartbeat of Excitement. Good things are about to unbox. Coming soon to dokii.in.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
