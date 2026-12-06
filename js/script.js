@@ -9,7 +9,7 @@
 const DOKII_SOCIAL_LINKS = Object.freeze({
   instagram: 'https://instagram.com/dokii.in',
   whatsapp:
-    'https://wa.me/910000000000?text=Hi%20DOKII!%20I%27m%20excited%20for%20the%20launch%20at%20dokii.in',
+    'https://wa.me/917012277828?text=Hi%20DOKII!%20I%27m%20excited%20for%20the%20launch%20at%20dokii.in',
 });
 
 /**
